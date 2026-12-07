@@ -17,7 +17,7 @@ There is no list of people to choose from. Sign in with a work email, then press
 | Finance (CFO) | yusuf.shoetan@skystone-finance.com |
 | Managing Director | ola.olabinjo@skystone-finance.com |
 | System administrator | yetunde.abubakar@skystone-finance.com |
-| Head of Talent | oluwatimilehin.ade-odunta@skystone-finance.com |
+| Head of Talent | timilehin.ade-oduntan@skystone-finance.com |
 | Internal Audit | abdullahi.abubakar@skystone-finance.com |
 
 Any of the other sample staff can sign in the same way (firstname.lastname@skystone-finance.com). The email domain is a placeholder until Skystone confirms its Microsoft 365 domain.

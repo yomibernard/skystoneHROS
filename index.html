@@ -671,6 +671,7 @@ function build(){
   var exo=emps.filter(function(e){return e.dept==='EXO';})[0];
   DEPTS.forEach(function(d){var h=emps.filter(function(e){return e.dept===d.code;})[0];if(h&&d.code!=='EXO')h.managerId=exo.id;});
   emps.forEach(function(e){e.email=(e.first+'.'+e.last).toLowerCase()+'@skystone-finance.com';});
+  if(talentLead)talentLead.email='timilehin.ade-oduntan@skystone-finance.com';
   return {emps:emps,persona:{employee:crd[1].id,manager:crd[0].id,hr:hr[1].id,hoh:hr[0].id}};
 }
 var BASE=build(), P=BASE.persona;
